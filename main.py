@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-MESSAGE = "In my defence, you clicked Print fourteen times, so I assumed we were publishing a book and I was pacing the chapters."
+MESSAGE = "Please understand: I printed it perfectly in the other office, the one where somebody refilled my paper tray."
 
 
 def main():
